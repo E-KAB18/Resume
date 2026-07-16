@@ -28,5 +28,9 @@ Thumbs.db
 *.synctex.gz
 *.toc
 
+# Local build output folders
+build/
+_build_check/
+
 # Keep final resume outputs tracked if desired
 #!*.pdf
